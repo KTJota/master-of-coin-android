@@ -18,7 +18,8 @@ en su pantalla. De entrada son Google Wallet y los bancos que reconoce por el
 nombre, y puedes quitarlas o añadir otras.
 
 Los usa para una sola cosa: saber si es un pago o un cobro, sacar el importe, la
-moneda, el nombre y la fecha, y preguntarte si quieres apuntarlo.
+moneda, el nombre y la fecha, y preguntarte si quieres apuntarlo. Si enciendes
+«Apuntar los pagos solos», lo apunta sin preguntarte.
 
 No lee nada hasta que lo aceptas en la propia app.
 
@@ -28,8 +29,9 @@ texto. Desde Android 12, además, le pide al sistema que no le entregue los chat
 
 ## Qué guarda
 
-En el móvil, qué has contestado, qué apps has marcado y con qué navegador se
-abre la web.
+En el móvil, qué has contestado, qué apps has marcado, con qué navegador se
+abre la web, una clave al azar que se inventa la app y en qué cuaderno apunta
+los pagos.
 
 Los avisos que no entiende se quedan en la memoria, con todos los números
 cambiados por ceros, para enseñártelos. Desaparecen al cerrarse la app. Los que
@@ -37,13 +39,31 @@ parecen llevar un código o una clave no se quedan.
 
 ## Qué envía
 
-Tus avisos, a ningún sitio. La app no tiene permiso de Internet, ni publicidad,
-ni estadísticas.
+El texto de tus avisos, a ningún sitio. No lleva publicidad ni estadísticas.
+
+### Si apuntas tú los pagos
 
 Cuando tocas «Apuntar», abre Master of Coin con el importe, el
 nombre y la fecha en la parte de la dirección que va detrás de `#`, que el
 navegador no manda al servidor. Solo se guardan en tu cuenta si allí pulsas
 «Guardar».
+
+### Si enciendes «Apuntar los pagos solos»
+
+Viene apagado y se enciende en Master of Coin, en «Automatización». Mientras esté
+encendido, en cuanto llega el aviso de un pago o un cobro, la app manda a Master
+of Coin el importe, la moneda, el nombre, la fecha y si es un gasto o un ingreso.
+No manda el texto del aviso ni de qué app viene. Se guarda en el cuaderno que
+elegiste, y lo puedes deshacer desde el propio aviso o borrar en la web.
+
+Va cifrado (HTTPS) y con la clave de la app, que solo sirve para apuntar pagos en
+ese cuaderno y deshacerlos: con ella no se entra en tu cuenta. En tu cuenta se
+guarda una huella de esa clave, no la clave.
+
+Para eso es el permiso de Internet. Si has aceptado los avisos, la app también lo
+usa al abrir su pantalla, para preguntar si la opción está encendida.
+
+Se apaga en el mismo sitio, también desde otro móvil u ordenador.
 
 ## Qué no hace
 
@@ -54,7 +74,9 @@ y no te pide claves.
 
 Con «Dejar de leer mis avisos» deja de leer al momento. También puedes quitarle
 el permiso en los ajustes de Android o desinstalarla, y con eso se borra lo que guarda
-en el móvil. Tu cuenta de Master of Coin sigue como estaba.
+en el móvil. Tu cuenta de Master of Coin sigue como estaba. Si tenías encendido
+«Apuntar los pagos solos», apágalo en «Automatización» para borrar también la
+huella de la clave.
 
 ## Contacto
 

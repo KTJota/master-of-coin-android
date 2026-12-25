@@ -1,7 +1,7 @@
 # Master of Coin para Android
 
 [Master of Coin](https://the-master-of-coin.vercel.app) en una app. Además, si
-quieres, te pregunta si apuntas cada pago o cobro.
+quieres, te pregunta si apuntas cada pago o cobro, o los apunta sola.
 
 **[Descargar la última versión](https://github.com/KTJota/master-of-coin-android/releases/latest/download/master-of-coin-android.apk)** ·
 [Todas las versiones](https://github.com/KTJota/master-of-coin-android/releases) ·
@@ -17,8 +17,12 @@ uno es un pago o un cobro, te pregunta «¿Apuntar este gasto?» y, si dices que
 abre el formulario con el importe, el nombre y la fecha puestos. No se guarda
 nada hasta que pulsas «Guardar».
 
+Si prefieres que no te pregunte, enciende «Apuntar los pagos solos» en Master of
+Coin, en «Automatización». Cada pago se guarda en tu cuenta en cuanto llega el
+aviso, y puedes deshacerlo desde ahí. Si duda, te pregunta.
+
 - No lee ningún aviso hasta que lo aceptas, y tú eliges de qué apps.
-- No tiene permiso de Internet: no puede enviar tus avisos a ningún sitio.
+- No envía el texto de tus avisos a ningún sitio.
 - No guarda, oculta, borra ni contesta notificaciones.
 
 ## Instalarla
