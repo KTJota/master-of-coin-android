@@ -4,7 +4,7 @@ Master of Coin en tu móvil Android, y tus pagos apuntados al momento.
 
 [English](README.md)
 
-**[Descargar la última versión](https://github.com/KTJota/master-of-coin-android/releases/latest/download/master-of-coin-android.apk)** ·
+**[Descargar la última versión](https://the-master-of-coin.vercel.app/android)** ·
 [Todas las versiones](https://github.com/KTJota/master-of-coin-android/releases) ·
 [Política de privacidad](PRIVACY.md)
 
