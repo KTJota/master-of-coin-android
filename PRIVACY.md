@@ -1,7 +1,15 @@
 # Política de privacidad
 
-**Avisos de Master of Coin**, app para Android. Última actualización: 25 de
+**Master of Coin**, app para Android. Última actualización: 25 de
 diciembre de 2026.
+
+## La app y la web
+
+La app enseña la web de Master of Coin con el navegador de tu móvil. Lo que
+apuntas ahí se guarda en tu cuenta, igual que si entras desde el navegador.
+
+Lo que sigue es sobre los avisos de pagos, que es lo que la app añade. Es
+opcional: con «Ahora no» puedes usarla sin que lea ninguno.
 
 ## Qué lee y para qué
 
@@ -20,7 +28,8 @@ texto. Desde Android 12, además, le pide al sistema que no le entregue los chat
 
 ## Qué guarda
 
-En el móvil, solo que has aceptado y qué apps has marcado.
+En el móvil, qué has contestado, qué apps has marcado y con qué navegador se
+abre la web.
 
 Los avisos que no entiende se quedan en la memoria, con todos los números
 cambiados por ceros, para enseñártelos. Desaparecen al cerrarse la app. Los que
@@ -28,9 +37,10 @@ parecen llevar un código o una clave no se quedan.
 
 ## Qué envía
 
-Nada. No tiene permiso de Internet, ni publicidad, ni estadísticas.
+Tus avisos, a ningún sitio. La app no tiene permiso de Internet, ni publicidad,
+ni estadísticas.
 
-Cuando tocas «Apuntar», abre Master of Coin en tu navegador con el importe, el
+Cuando tocas «Apuntar», abre Master of Coin con el importe, el
 nombre y la fecha en la parte de la dirección que va detrás de `#`, que el
 navegador no manda al servidor. Solo se guardan en tu cuenta si allí pulsas
 «Guardar».
@@ -43,7 +53,8 @@ y no te pide claves.
 ## Cómo dejar de usarla
 
 Con «Dejar de leer mis avisos» deja de leer al momento. También puedes quitarle
-el permiso en los ajustes de Android o desinstalarla, y con eso se borra todo.
+el permiso en los ajustes de Android o desinstalarla, y con eso se borra lo que guarda
+en el móvil. Tu cuenta de Master of Coin sigue como estaba.
 
 ## Contacto
 

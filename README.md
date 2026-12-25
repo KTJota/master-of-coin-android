@@ -1,7 +1,7 @@
-# Avisos de Master of Coin
+# Master of Coin para Android
 
-App para Android que, cuando pagas o te pagan, te pregunta si quieres apuntarlo
-en [Master of Coin](https://the-master-of-coin.vercel.app).
+[Master of Coin](https://the-master-of-coin.vercel.app) en una app. Además, si
+quieres, te pregunta si apuntas cada pago o cobro.
 
 **[Descargar la última versión](https://github.com/KTJota/master-of-coin-android/releases/latest/download/master-of-coin-avisos.apk)** ·
 [Todas las versiones](https://github.com/KTJota/master-of-coin-android/releases) ·
@@ -9,19 +9,23 @@ en [Master of Coin](https://the-master-of-coin.vercel.app).
 
 ## Qué hace
 
-Lee los avisos de Google Wallet y de tus bancos. Cuando uno es un pago o un
-cobro, te pregunta «¿Apuntar este gasto?» y, si dices que sí, abre Master of Coin
-con el importe, el nombre y la fecha puestos. No se guarda nada hasta que pulsas
-«Guardar».
+Es la web de siempre, a pantalla completa y con tu misma cuenta. La abre el
+navegador de tu móvil.
 
-- No lee nada hasta que lo aceptas, y tú eliges de qué apps.
+Si aceptas los avisos de pagos, lee los de Google Wallet y de tus bancos. Cuando
+uno es un pago o un cobro, te pregunta «¿Apuntar este gasto?» y, si dices que sí,
+abre el formulario con el importe, el nombre y la fecha puestos. No se guarda
+nada hasta que pulsas «Guardar».
+
+- No lee ningún aviso hasta que lo aceptas, y tú eliges de qué apps.
 - No tiene permiso de Internet: no puede enviar tus avisos a ningún sitio.
 - No guarda, oculta, borra ni contesta notificaciones.
 
 ## Instalarla
 
 1. Descárgala desde el móvil y ábrela.
-2. Lee qué hace, acéptalo y dale los dos permisos.
+2. Para que te pregunte por los pagos, lee qué hace, acéptalo y dale los dos
+   permisos. Si no, pulsa «Ahora no».
 3. Pulsa «Probar con un pago de mentira».
 
 ### Si Android no te deja dar el permiso
