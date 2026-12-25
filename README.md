@@ -1,57 +1,70 @@
-# Master of Coin para Android
+# Master of Coin for Android
 
-[Master of Coin](https://the-master-of-coin.vercel.app) en una app. Además, si
-quieres, te pregunta si apuntas cada pago o cobro, o los apunta sola.
+Master of Coin on your Android phone, with your payments recorded as they happen.
 
-**[Descargar la última versión](https://github.com/KTJota/master-of-coin-android/releases/latest/download/master-of-coin-android.apk)** ·
-[Todas las versiones](https://github.com/KTJota/master-of-coin-android/releases) ·
-[Política de privacidad](PRIVACY.md)
+[Español](README.es.md)
 
-## Qué hace
+**[Download the latest version](https://github.com/KTJota/master-of-coin-android/releases/latest/download/master-of-coin-android.apk)** ·
+[All versions](https://github.com/KTJota/master-of-coin-android/releases) ·
+[Privacy policy (in Spanish)](PRIVACY.md)
 
-Es la web de siempre, a pantalla completa y con tu misma cuenta. La abre el
-navegador de tu móvil.
+## Features
 
-Si aceptas los avisos de pagos, lee los de Google Wallet y de tus bancos. Cuando
-uno es un pago o un cobro, te pregunta «¿Apuntar este gasto?» y, si dices que sí,
-abre el formulario con el importe, el nombre y la fecha puestos. No se guarda
-nada hasta que pulsas «Guardar».
+It is [the website](https://the-master-of-coin.vercel.app), full screen and with
+the same account, opened by your phone's browser.
 
-Si prefieres que no te pregunte, enciende «Apuntar los pagos solos» en Master of
-Coin, en «Automatización». Cada pago se guarda en tu cuenta en cuanto llega el
-aviso, y puedes deshacerlo desde ahí. Si duda, te pregunta.
+If you accept it, it also reads the notifications of Google Wallet and your banks.
+When one is a payment, sent or received, it asks whether to record it. Say yes and
+the form opens with the amount, the name and the date filled in. Nothing is saved
+until you press «Guardar» (Save).
 
-- No lee ningún aviso hasta que lo aceptas, y tú eliges de qué apps.
-- No envía el texto de tus avisos a ningún sitio.
-- No guarda, oculta, borra ni contesta notificaciones.
+If you would rather not be asked, turn on «Apuntar los pagos solos» (Record
+payments automatically) in Master of Coin, under «Automatización» (Automation).
+Each payment is saved to your account as soon as its notification arrives, and
+you can undo it from there. When in doubt, it asks.
 
-## Instalarla
+- It reads no notification until you accept, and you choose from which apps.
+- It does not send the text of your notifications anywhere.
+- It does not store, hide, delete or answer notifications.
 
-1. Descárgala desde el móvil y ábrela.
-2. Para que te pregunte por los pagos, lee qué hace, acéptalo y dale los dos
-   permisos. Si no, pulsa «Ahora no».
-3. Pulsa «Probar con un pago de mentira».
+The website is in Spanish and English; the app's own screens are in Spanish, so
+their buttons are given here as you will see them.
 
-### Si Android no te deja dar el permiso
+## Install
 
-1. En la app, pulsa «Permitir» en «Leer notificaciones» y cierra el aviso de
-   Android.
-2. Mantén pulsado el icono de la app y entra en «Información de la aplicación».
-3. Toca los tres puntos (⋮) de arriba a la derecha y elige «Permitir ajustes
-   restringidos».
-4. Confirma con tu huella, tu cara o tu PIN.
-5. Vuelve a la app y pulsa «Permitir» otra vez.
+1. Download it on your phone and open it.
+2. To be asked about payments, read what it does, accept it and give it both
+   permissions. If not, tap «Ahora no» (Not now).
+3. Tap «Probar con un pago de mentira» to try it with a made-up payment.
 
-### Si Play Protect la bloquea
+### If Android won't let you give the permission
 
-Google bloquea cualquier app que pueda leer notificaciones y se descargue con el
-navegador, un chat o el gestor de archivos
-([su explicación](https://developers.google.com/android/play-protect/warning-dev-guidance)).
-No desactives Play Protect para instalarla.
+1. In the app, tap «Permitir» (Allow) next to «Leer notificaciones» and close
+   Android's notice.
+2. Press and hold the app's icon and open "App info".
+3. Tap the three dots (⋮) at the top right and choose "Allow restricted settings".
+4. Confirm with your fingerprint, face or PIN.
+5. Go back to the app and tap «Permitir» again.
 
-## Si algo falla
+### If Play Protect blocks it
 
-Cuéntalo en las [incidencias](https://github.com/KTJota/master-of-coin-android/issues).
-Son públicas: no pongas nombres, importes ni números de tarjeta.
+Google blocks any app that can read notifications and is downloaded with a
+browser, a chat or a file manager
+([its explanation](https://developers.google.com/android/play-protect/warning-dev-guidance)).
+Don't turn Play Protect off to install it.
 
-Aquí solo se publican las versiones; el código no es público.
+### Updating
+
+In the app, open «Automatización» and tap «Actualizar a la última versión» (Update
+to the latest version). It installs over the one you have, and nothing is lost.
+
+## Contributing
+
+If something fails, say so in the
+[issues](https://github.com/KTJota/master-of-coin-android/issues). They are public:
+leave out names, amounts and card numbers. Only the releases are published here;
+the code is not public.
+
+## License
+
+All rights reserved, KTJota.
