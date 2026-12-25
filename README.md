@@ -3,7 +3,7 @@
 [Master of Coin](https://the-master-of-coin.vercel.app) en una app. Además, si
 quieres, te pregunta si apuntas cada pago o cobro.
 
-**[Descargar la última versión](https://github.com/KTJota/master-of-coin-android/releases/latest/download/master-of-coin-avisos.apk)** ·
+**[Descargar la última versión](https://github.com/KTJota/master-of-coin-android/releases/latest/download/master-of-coin-android.apk)** ·
 [Todas las versiones](https://github.com/KTJota/master-of-coin-android/releases) ·
 [Política de privacidad](PRIVACY.md)
 
