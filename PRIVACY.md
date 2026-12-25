@@ -1,0 +1,51 @@
+# Política de privacidad
+
+**Avisos de Master of Coin**, app para Android. Última actualización: 25 de
+diciembre de 2026.
+
+## Qué lee y para qué
+
+Lee el título y el texto de las notificaciones de las apps que tengas marcadas
+en su pantalla. De entrada son Google Wallet y los bancos que reconoce por el
+nombre, y puedes quitarlas o añadir otras.
+
+Los usa para una sola cosa: saber si es un pago o un cobro, sacar el importe, la
+moneda, el nombre y la fecha, y preguntarte si quieres apuntarlo.
+
+No lee nada hasta que lo aceptas en la propia app.
+
+El permiso de Android para leer notificaciones vale para todas las apps. De las
+que no están marcadas, la app mira de cuál vienen y las descarta sin leer el
+texto. Desde Android 12, además, le pide al sistema que no le entregue los chats.
+
+## Qué guarda
+
+En el móvil, solo que has aceptado y qué apps has marcado.
+
+Los avisos que no entiende se quedan en la memoria, con todos los números
+cambiados por ceros, para enseñártelos. Desaparecen al cerrarse la app. Los que
+parecen llevar un código o una clave no se quedan.
+
+## Qué envía
+
+Nada. No tiene permiso de Internet, ni publicidad, ni estadísticas.
+
+Cuando tocas «Apuntar», abre Master of Coin en tu navegador con el importe, el
+nombre y la fecha en la parte de la dirección que va detrás de `#`, que el
+navegador no manda al servidor. Solo se guardan en tu cuenta si allí pulsas
+«Guardar».
+
+## Qué no hace
+
+No oculta, borra ni contesta notificaciones. No hace pagos, no entra en tu banco
+y no te pide claves.
+
+## Cómo dejar de usarla
+
+Con «Dejar de leer mis avisos» deja de leer al momento. También puedes quitarle
+el permiso en los ajustes de Android o desinstalarla, y con eso se borra todo.
+
+## Contacto
+
+En las [incidencias del repositorio](https://github.com/KTJota/master-of-coin-android/issues).
+Son públicas: no pongas datos personales.
