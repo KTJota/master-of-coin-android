@@ -21,11 +21,15 @@ until you press «Guardar» (Save).
 If you would rather not be asked, turn on «Apuntar los pagos solos» (Record
 payments automatically) in Master of Coin, under «Automatización» (Automation).
 Each payment is saved to your account as soon as its notification arrives, and
-you can undo it from there. When in doubt, it asks.
+you can undo it from there. When in doubt, it asks. Without a connection, the
+payment waits on the phone and is recorded when it is back.
+
+To record something by hand, put the «+» widget on the home screen or «Añadir
+movimiento» (Add) in the quick settings.
 
 - It reads no notification until you accept, and you choose from which apps.
 - It does not send the text of your notifications anywhere.
-- It does not store, hide, delete or answer notifications.
+- It does not store the text of your notifications, nor hide, delete or answer them.
 
 The website is in Spanish and English; the app's own screens are in Spanish, so
 their buttons are given here as you will see them.
@@ -45,6 +49,12 @@ their buttons are given here as you will see them.
 3. Tap the three dots (⋮) at the top right and choose "Allow restricted settings".
 4. Confirm with your fingerprint, face or PIN.
 5. Go back to the app and tap «Permitir» again.
+
+### If you have a Xiaomi, Redmi or POCO
+
+Press and hold the app's icon, open "App info" and turn on "Autostart" («Inicio
+automático»). Without it, if the phone closes the app, no payment is read until you
+open it.
 
 ### If Play Protect blocks it
 

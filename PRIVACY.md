@@ -33,6 +33,12 @@ En el móvil, qué has contestado, qué apps has marcado, con qué navegador se
 abre la web, una clave al azar que se inventa la app y en qué cuaderno apunta
 los pagos.
 
+Con «Apuntar los pagos solos» encendido, también los pagos que aún no ha podido
+mandar: el importe, la moneda, el nombre, la fecha y si es un gasto o un ingreso.
+Cada uno se borra del móvil en cuanto Master of Coin contesta. Si en tres días no
+lo consigue, lo borra la próxima vez que lo intenta y te pregunta si quieres
+apuntarlo.
+
 Los avisos que no entiende se quedan en la memoria, con todos los números
 cambiados por ceros, para enseñártelos. Desaparecen al cerrarse la app. Los que
 parecen llevar un código o una clave no se quedan.
@@ -60,7 +66,10 @@ Va cifrado (HTTPS) y con la clave de la app, que solo sirve para apuntar pagos e
 ese cuaderno y deshacerlos: con ella no se entra en tu cuenta. En tu cuenta se
 guarda una huella de esa clave, no la clave.
 
-Para eso usa el permiso de Internet. Si has aceptado los avisos, la app también lo
+Sin conexión, el pago espera en el móvil y la app lo manda cuando vuelve, o al
+abrirla. Para saber cuándo hay conexión usa el permiso de ver el estado de la red.
+
+Para mandarlos usa el permiso de Internet. Si has aceptado los avisos, la app también lo
 usa al abrir su pantalla y cuando llega el aviso de un pago, para preguntar si la
 opción está encendida. Ahí solo manda su clave, nada del pago.
 
@@ -83,7 +92,8 @@ y no te pide claves.
 
 ## Cómo dejar de usarla
 
-Con «Dejar de leer mis avisos» deja de leer al momento. También puedes quitarle
+Con «Dejar de leer mis avisos» deja de leer al momento y borra los pagos que
+estuvieran esperando. También puedes quitarle
 el permiso en los ajustes de Android o desinstalarla, y con eso se borra lo que guarda
 en el móvil. Tu cuenta de Master of Coin sigue como estaba. Si tenías encendido
 «Apuntar los pagos solos», apágalo en «Automatización» para borrar también la

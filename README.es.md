@@ -20,11 +20,15 @@ nada hasta que pulsas «Guardar».
 
 Si prefieres que no te pregunte, enciende «Apuntar los pagos solos» en Master of
 Coin, en «Automatización». Cada pago se guarda en tu cuenta en cuanto llega el
-aviso, y puedes deshacerlo desde ahí. Si duda, te pregunta.
+aviso, y puedes deshacerlo desde ahí. Si duda, te pregunta. Sin conexión, el pago
+espera en el móvil y se apunta cuando vuelve.
+
+Para apuntar algo a mano, pon el widget «+» en la pantalla de inicio o el botón
+«Añadir movimiento» en los ajustes rápidos.
 
 - No lee ningún aviso hasta que lo aceptas, y tú eliges de qué apps.
 - No envía el texto de tus avisos a ningún sitio.
-- No guarda, oculta, borra ni contesta notificaciones.
+- No guarda el texto de tus notificaciones, ni las oculta, borra o contesta.
 
 ## Instalarla
 
@@ -42,6 +46,12 @@ aviso, y puedes deshacerlo desde ahí. Si duda, te pregunta.
    restringidos».
 4. Confirma con tu huella, tu cara o tu PIN.
 5. Vuelve a la app y pulsa «Permitir» otra vez.
+
+### Si tienes un Xiaomi, Redmi o POCO
+
+Mantén pulsado el icono de la app, entra en «Información de la aplicación» y
+enciende «Inicio automático». Sin eso, si el móvil cierra la app, no lee ningún
+pago hasta que la abres.
 
 ### Si Play Protect la bloquea
 
