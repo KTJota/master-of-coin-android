@@ -30,8 +30,8 @@ texto. Desde Android 12, además, le pide al sistema que no le entregue los chat
 ## Qué guarda
 
 En el móvil, qué has contestado, qué apps has marcado, con qué navegador se
-abre la web, una clave al azar que se inventa la app y en qué cuaderno apunta
-los pagos.
+abre la web, el tema que tienes puesto en ella, una clave al azar que se inventa
+la app y en qué cuaderno apunta los pagos.
 
 Con «Apuntar los pagos solos» encendido, también los pagos que aún no ha podido
 mandar: el importe, la moneda, el nombre, la fecha y si es un gasto o un ingreso.
