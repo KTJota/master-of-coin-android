@@ -60,11 +60,21 @@ Va cifrado (HTTPS) y con la clave de la app, que solo sirve para apuntar pagos e
 ese cuaderno y deshacerlos: con ella no se entra en tu cuenta. En tu cuenta se
 guarda una huella de esa clave, no la clave.
 
-Para eso es el permiso de Internet. Si has aceptado los avisos, la app también lo
+Para eso usa el permiso de Internet. Si has aceptado los avisos, la app también lo
 usa al abrir su pantalla y cuando llega el aviso de un pago, para preguntar si la
 opción está encendida. Ahí solo manda su clave, nada del pago.
 
 Se apaga en el mismo sitio, también desde otro móvil u ordenador.
+
+### Si pulsas «Actualizar»
+
+Desde la versión 0.6.0, la app pregunta a GitHub cuál es la última versión, la
+descarga de ahí y se la pasa a Android para que la instale. No manda nada tuyo,
+aunque GitHub ve tu dirección IP, como cualquier página que visitas. Solo lo hace
+cuando lo pulsas.
+
+Para eso es el permiso de instalar aplicaciones, que Android te pide la primera
+vez. La app solo lo usa para sus propias versiones.
 
 ## Qué no hace
 

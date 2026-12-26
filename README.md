@@ -55,8 +55,13 @@ Don't turn Play Protect off to install it.
 
 ### Updating
 
-In the app, open «Automatización» and tap «Actualizar a la última versión» (Update
-to the latest version). It installs over the one you have, and nothing is lost.
+From version 0.6.0 on, the app updates itself. When there is a new version, open
+«Automatización» and tap «Actualizar a la…» (Update to…). The first time, Android
+asks you to allow the app to install its updates. Then confirm, and if Play Protect
+warns you, choose to install it anyway. Nothing is lost.
+
+With an older version, [download the latest one](https://the-master-of-coin.vercel.app/android)
+and open it: it installs over the one you have.
 
 ## Contributing
 

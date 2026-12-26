@@ -52,8 +52,13 @@ No desactives Play Protect para instalarla.
 
 ## Actualizarla
 
-En la app, entra en «Automatización» y pulsa «Actualizar a la última versión». Se
-instala encima de la que tienes, sin perder nada.
+Desde la versión 0.6.0, la app se actualiza sola. Cuando haya una versión nueva,
+entra en «Automatización» y pulsa «Actualizar a la…». La primera vez, Android te
+pide permiso para que la app instale sus actualizaciones. Después confirma y, si
+Play Protect te avisa, elige instalarla de todas formas. No se pierde nada.
+
+Si tienes una anterior, [descarga la última](https://the-master-of-coin.vercel.app/android)
+y ábrela: se instala encima de la que tienes.
 
 ## Si algo falla
 
