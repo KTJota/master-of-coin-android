@@ -1,6 +1,6 @@
 # Política de privacidad
 
-**Master of Coin**, app para Android. Última actualización: 25 de
+**Master of Coin**, app para Android. Última actualización: 26 de
 diciembre de 2026.
 
 ## La app y la web
@@ -61,7 +61,8 @@ ese cuaderno y deshacerlos: con ella no se entra en tu cuenta. En tu cuenta se
 guarda una huella de esa clave, no la clave.
 
 Para eso es el permiso de Internet. Si has aceptado los avisos, la app también lo
-usa al abrir su pantalla, para preguntar si la opción está encendida.
+usa al abrir su pantalla y cuando llega el aviso de un pago, para preguntar si la
+opción está encendida. Ahí solo manda su clave, nada del pago.
 
 Se apaga en el mismo sitio, también desde otro móvil u ordenador.
 
